@@ -17,19 +17,19 @@
   ],
   "_auto": "Auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id; \"views\" is re-pulled from TikTok (monotonic: never decreases). New/removed videos ship immediately; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write.",
   "_lastRefresh": {
-    "at": "2026-12-06T13:54:43.263Z"
+    "at": "2026-12-06T22:02:50.568Z"
   },
   "videos": [
     {
       "url": "https://www.tiktok.com/@zh.who/video/7707068894841769229",
       "date": "2026-11-12",
-      "views": 468,
+      "views": 471,
       "note": "Sneak peaks from our photoshoot in Graffiti ally , more to co…"
     },
     {
       "url": "https://www.tiktok.com/@zh.who/video/7703284165050961182",
       "date": "2026-11-01",
-      "views": 1059,
+      "views": 1060,
       "note": "Truck almost took out so he hit him with the double pump 🍆💦…"
     },
     {
@@ -47,13 +47,13 @@
     {
       "url": "https://www.tiktok.com/@zh.who/video/7697330032498199839",
       "date": "2026-10-16",
-      "views": 6322,
+      "views": 6331,
       "note": "POV: You stop at a gas station in Detroit for 2 minutes 💀🤣P…"
     },
     {
       "url": "https://www.tiktok.com/@zh.who/video/7693050656894045471",
       "date": "2026-10-05",
-      "views": 3102,
+      "views": 3104,
       "note": "Who flooded my race track 😔🏍️ Turning this thing into a sup…"
     },
     {
@@ -65,7 +65,7 @@
     {
       "url": "https://www.tiktok.com/@zh.who/video/7687822801679568159",
       "date": "2026-09-21",
-      "views": 1248,
+      "views": 1249,
       "note": "What bike would you choose? 🏍🔥👀👀 ZH2,H2SX,GSXR1000,ZX14R?…"
     },
     {
