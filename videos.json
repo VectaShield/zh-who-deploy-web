@@ -17,7 +17,7 @@
   ],
   "_auto": "Auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id; \"views\" is re-pulled from TikTok (monotonic: never decreases). New/removed videos ship immediately; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write.",
   "_lastRefresh": {
-    "at": "2026-12-16T08:08:51.342Z"
+    "at": "2026-12-17T01:01:06.431Z"
   },
   "videos": [
     {
@@ -41,7 +41,7 @@
     {
       "url": "https://www.tiktok.com/@zh.who/video/7697664944082406687",
       "date": "2026-10-17",
-      "views": 1893,
+      "views": 1894,
       "note": "The MOM was NOT happy when they wanted motorcycles 💀 PART 2/…"
     },
     {
