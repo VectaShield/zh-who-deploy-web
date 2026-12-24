@@ -17,13 +17,13 @@
   ],
   "_auto": "Auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id; \"views\" is re-pulled from TikTok (monotonic: never decreases). New/removed videos ship immediately; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write.",
   "_lastRefresh": {
-    "at": "2026-12-24T07:50:33.034Z"
+    "at": "2026-12-24T15:54:13.478Z"
   },
   "videos": [
     {
       "url": "https://www.tiktok.com/@zh.who/video/7720745981767126302",
       "date": "2026-12-18",
-      "views": 4766,
+      "views": 4780,
       "note": "Which one are you taking home? 👀 Or if you've got a \"better\"…"
     },
     {
@@ -47,7 +47,7 @@
     {
       "url": "https://www.tiktok.com/@zh.who/video/7697664944082406687",
       "date": "2026-10-17",
-      "views": 1903,
+      "views": 1904,
       "note": "The MOM was NOT happy when they wanted motorcycles 💀 PART 2/…"
     },
     {
@@ -113,7 +113,7 @@
     {
       "url": "https://www.tiktok.com/@zh.who/video/7668049880547380511",
       "date": "2026-07-29",
-      "views": 8794,
+      "views": 8798,
       "note": "We set out to be the first bikes across the Gordie Howe Bridg…"
     },
     {
